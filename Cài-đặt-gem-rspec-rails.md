@@ -1,5 +1,5 @@
 * **Add gem to Gemfile and bundle**  
-```
+```ruby
 group :development, :test do
   gem 'rspec-rails', '~> 3.4'
 end
